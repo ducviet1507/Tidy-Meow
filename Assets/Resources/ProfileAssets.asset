@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da6b5215245678a902f049ea4f5d0166, type: 3}
+  m_Name: ProfileAssets
+  m_EditorClassIdentifier:
+  AvatarCollection: {fileID: 11400000, guid: 55240f8a1487f0c4eb5f57dd4752caa1, type: 2}
+  AvatarButtonPrefab: {fileID: 114431747880211819, guid: feb4d3383c8909c4bafde31b9025e02a, type: 2}
+  EditProfileDialog: {fileID: 114460899762230960, guid: 2c4587513fc6cb845a1358f99bfe6a2f, type: 2}
+  ChangeNameDialog: {fileID: 114161865627300711, guid: ddb4051f380c25e4e9e75cb7f1159257, type: 2}
+  AreYouSureDialog: {fileID: 114218713684486987, guid: eb00c93b826fe934494e67df015c587b, type: 2}
+  NameChangeSuccessDialog: {fileID: 114727989873720270, guid: 46b814fe163f99d4399bd36cffc8a715, type: 2}

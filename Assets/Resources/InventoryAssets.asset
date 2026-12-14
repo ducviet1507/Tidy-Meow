@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50befe3affbcf517337ab59696b618af, type: 3}
+  m_Name: InventoryAssets
+  m_EditorClassIdentifier:
+  CoinReward: {fileID: 21300000, guid: 1f9b35ca1ebfbc3459e77fae3c9946ff, type: 2}
+  CoinStickerReward: {fileID: 21300000, guid: 5aeacf74036b01043989a1f825f16a2b, type: 2}
+  InfiniteLivesReward: {fileID: 21300000, guid: c121479ba5aa0674bbb9da4a1db5628a, type: 2}
+  InfiniteLivesStickerReward: {fileID: 21300000, guid: 50c3dba343b47814b9e1f646c3c83025, type: 2}
+  MagnifierStickerReward: {fileID: 21300000, guid: ff4de7a992f53064c9f4788b24039d7f, type: 2}
+  MagicHandStickerReward: {fileID: 21300000, guid: a21ebd5bccbb17347934c710aadfe058, type: 2}
+  MagicWandStickerReward: {fileID: 21300000, guid: 21e8fbcf1e88ecc479505d6996a17899, type: 2}
+  ChestSpriteEntries:
+  - RewardName: 1
+    Sprite: {fileID: 21300000, guid: bf60600ff3f3e414287a7eaf9610703b, type: 2}
+  - RewardName: 2
+    Sprite: {fileID: 21300000, guid: 59e6689f3e6ab1d488d6623bc091f510, type: 2}
+  - RewardName: 3
+    Sprite: {fileID: 21300000, guid: a1fb348273900cc42b3714dd3255bb44, type: 2}
+  - RewardName: 4
+    Sprite: {fileID: 21300000, guid: 7ab12595bf5878c4dbf1773a68ba14f1, type: 2}
+  - RewardName: 5
+    Sprite: {fileID: 21300000, guid: 98b4ec7f5b23a954e9d0aad4e9055b67, type: 2}
+  - RewardName: 6
+    Sprite: {fileID: 21300000, guid: d5e051f86f96aec4091e547e696c5eba, type: 2}
+  RewardViewPrefab: {fileID: 114650748371364020, guid: 023e857df6afb714996f056612469609, type: 2}
+  StickerRewardPrefab: {fileID: 114769109455663772, guid: 172c738e9f2a911498b7bf80e88f878e, type: 2}
+  GenericRewardAnimation: {fileID: 114803691095352569, guid: c55d264f60f27d246bae8858e9f5ff8a, type: 2}

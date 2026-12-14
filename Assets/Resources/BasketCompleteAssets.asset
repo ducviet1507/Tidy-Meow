@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90b621aa3053a6c100b53dbfce06afee, type: 3}
+  m_Name: BasketCompleteAssets
+  m_EditorClassIdentifier:
+  AdditiveMaterial: {fileID: 2100000, guid: 1393d95e4c2a1ed4e9b427a2819cf7ba, type: 2}
+  StampHalf: {fileID: 21300000, guid: b0389d34202edc247b375177ab3cb4aa, type: 2}
+  StampCheck: {fileID: 21300000, guid: b6680f7b6ff57eb4bb72db7ac4627b58, type: 2}
+  Star: {fileID: 21300000, guid: 546ef81cb401a29428710a42a0adc08a, type: 2}
+  RewardHit: {fileID: 114108830530106358, guid: 669516bf3e0c7914ab9bb3d457a75ffd, type: 2}
+  Burst: {fileID: 198497749558019918, guid: a80d1f610f2b4964e96f75d4d6112b3b, type: 2}

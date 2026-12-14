@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 193e303948673841eaeb4112dc47fbed, type: 3}
+  m_Name: LevelSceneDialogAssets
+  m_EditorClassIdentifier:
+  LevelWinDialog: {fileID: 114531600560468166, guid: 3d36b6d060dd4c84cb992cebda5c6266, type: 2}
+  LevelTimeoutFailDialog: {fileID: 114757471085121951, guid: 567c82628c9162042a09354e97ce52da, type: 2}
+  LevelTrayFullFailDialog: {fileID: 114173916105088788, guid: 1cf12e2de4dd61f4285398d44b303c2e, type: 2}
+  LevelLoseDialog: {fileID: 114688249856269870, guid: c3019ac0c0147d749863b6da18eb8c74, type: 2}
+  LevelPauseDialog: {fileID: 114863186729843324, guid: 8e3437d90d1ef9544b36af29795ee9d2, type: 2}
+  LevelQuitDialog: {fileID: 114291521161592703, guid: 8a0256fb4e5f6d545a05b16ad0145e38, type: 2}
+  LevelRestartDialog: {fileID: 114353940691616068, guid: de6aa7b0a3562fe469507be73398f929, type: 2}
+  TrayUnlockDialog: {fileID: 114149164812580214, guid: 147120a2381280340988343753fa5a47, type: 2}
+  BasketUnlockDialog: {fileID: 114215955148792426, guid: 172f1f234dea52441bc744b73ba8d336, type: 2}
+  BoosterBuyDialog: {fileID: 114469086497694706, guid: 19ebb0a50cc712240b622c4f4281dcd5, type: 2}

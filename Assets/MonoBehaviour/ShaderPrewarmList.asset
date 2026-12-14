@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa15e9a2da382be22c8dff5221ddbda, type: 3}
+  m_Name: ShaderPrewarmList
+  m_EditorClassIdentifier:
+  Materials:
+  - {fileID: 2100000, guid: ed6dc84c84552454cb614ffc605efab0, type: 2}
+  - {fileID: 2100000, guid: 70cb235446065094bb29e96d4194b837, type: 2}
+  - {fileID: 2100000, guid: b5d2429b7114ea54481eeb4148aeeae4, type: 2}
+  - {fileID: 2100000, guid: 0a8584c0f50886342ad3a987fc57f55d, type: 2}
+  - {fileID: 2100000, guid: edf927f3abefca142827aaa2d51d719a, type: 2}
+  - {fileID: 2100000, guid: 806e0979c7105af4bad9b8cf34d2b54f, type: 2}
+  - {fileID: 2100000, guid: 825424d6ed958824991dd25d0693cf03, type: 2}
+  - {fileID: 2100000, guid: 35a4cb6fb39acd64993419a94f9af441, type: 2}
+  - {fileID: 2100000, guid: 95968c6791a5ef94983ed3a31b18e1b7, type: 2}
+  - {fileID: 2100000, guid: 795a80202c6847b48bedc5784358da5a, type: 2}
+  - {fileID: 2100000, guid: dee3a18b0a3a747448c5e95a253c6ceb, type: 2}
+  - {fileID: 2100000, guid: 76b454abf40363d4ab089b6a2db6208c, type: 2}
+  - {fileID: 2100000, guid: 0c7d623ea6e6619409b3fb3d86656ba5, type: 2}
+  - {fileID: 2100000, guid: 37403df2bfa252547937eb5d686fb315, type: 2}
+  - {fileID: 2100000, guid: 2c1f98480cc620e4d9076a8701275155, type: 2}
+  - {fileID: 2100000, guid: 8d0e71a88018e754692b306832939934, type: 2}
+  - {fileID: 2100000, guid: dea4715eb65f6e84eadfd98a51b4335c, type: 2}
+  - {fileID: 2100000, guid: cd31647f86345f54480cc8b1cebd3517, type: 2}
+  - {fileID: 2100000, guid: c6d9aabeda45dfc40a1a41441191e785, type: 2}
+  - {fileID: 2100000, guid: 38982b3d6b4c1fd4cb8f8a2fd2d63a1e, type: 2}
+  - {fileID: 2100000, guid: 2845678b52d65234486c938cf292d75a, type: 2}
+  - {fileID: 2100000, guid: 4faba1e7dc24f8f4d9890e8cd1788773, type: 2}
+  - {fileID: 2100000, guid: 585fd0867f970024a85ce9eb76e4e9cd, type: 2}
+  - {fileID: 2100000, guid: e61b4064472d67b409dd2ddc200bf682, type: 2}
+  - {fileID: 2100000, guid: 6fecc9f90002f7241b9406176f0e7387, type: 2}
+  - {fileID: 2100000, guid: 00973894e92f47c4a802e40071bc6531, type: 2}
+  - {fileID: 2100000, guid: 54915e5127423774095ca355b7533ac4, type: 2}
+  - {fileID: 2100000, guid: aa992300440214e45aee3f990b889abe, type: 2}
+  - {fileID: 2100000, guid: 74c8def007defc64db17f05ea00bcc36, type: 2}
+  - {fileID: 2100000, guid: 03f5a9189b087c14bba8fb4f1337acf1, type: 2}
+  - {fileID: 2100000, guid: 613ffbcc6e7db9340bdcb0516c3221c4, type: 2}
+  - {fileID: 2100000, guid: 90de14762d1074e4286b2b7f39ba9812, type: 2}
+  - {fileID: 2100000, guid: ad36dada66a34bd428bffef8a8643cfc, type: 2}
+  - {fileID: 2100000, guid: aded96779201bd84b92f38e103bed9f8, type: 2}
+  - {fileID: 2100000, guid: c619835fd72d01a4e9368cbe039e5a0e, type: 2}
+  - {fileID: 2100000, guid: 442e96ceded6a634e9348a6fa976014a, type: 2}
+  - {fileID: 2100000, guid: 8db3dcabbc4ef2f468205d443bed6202, type: 2}
+  - {fileID: 2100000, guid: 75d430b6e49bc9d418067a9030d0a5f8, type: 2}
+  - {fileID: 2100000, guid: 38d6cc0f610788c4aac36d8b3c1ce502, type: 2}
+  LayoutMeshes: []
+  LayoutMaterials: []
+  LayoutComboMaterials: []
+  FramesToRender: 2
+  CastShadows: 1

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f4e2e72b852a0b240ebe717247e04d1, type: 3}
+  m_Name: SocialSignInDialogAssets
+  m_EditorClassIdentifier:
+  SaveProgressDialog: {fileID: 114413287516763525, guid: 08aef3b5472d1bd49965313230e4b8a9, type: 2}
+  SocialSignInFailedDialog: {fileID: 114639440461313555, guid: 027fcfa716f75324ea7cd1fc41feb598, type: 2}
+  SocialSignInSuccessDialog: {fileID: 114604312886982375, guid: 5b5f8a742f493a14998595b1b3125b23, type: 2}
+  SocialSignOutAreYouSureDialog: {fileID: 114767673978015780, guid: ffc1b5d15c6c619448ec548e811a3caf, type: 2}
+  SocialSignOutDialog: {fileID: 114854994398761816, guid: 7e1ba3c0143c30f408d6c5725ddb4d73, type: 2}
+  SocialSignOutFailedDialog: {fileID: 114946247161141240, guid: 7907dbfa1f53cc544b7ec322e311f999, type: 2}

@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bb1812b26511d0f589c7db3cb8436a, type: 3}
+  m_Name: NotificationData
+  m_EditorClassIdentifier:
+  _entries:
+  - Identifier: 0
+    Config:
+      TitleKey: REMINDER_NOTIFICATION_1_TITLE
+      BodyKey: REMINDER_NOTIFICATION_1_BODY
+      Category: 0
+  - Identifier: 10
+    Config:
+      TitleKey: REMINDER_NOTIFICATION_2_TITLE
+      BodyKey: REMINDER_NOTIFICATION_2_BODY
+      Category: 0
+  - Identifier: 20
+    Config:
+      TitleKey: REMINDER_NOTIFICATION_3_TITLE
+      BodyKey: REMINDER_NOTIFICATION_3_BODY
+      Category: 0
+  - Identifier: 30
+    Config:
+      TitleKey: REMINDER_NOTIFICATION_4_TITLE
+      BodyKey: REMINDER_NOTIFICATION_4_BODY
+      Category: 0
+  - Identifier: 40
+    Config:
+      TitleKey: ALL_LIVES_RESTORED_NOTIFICATION_TITLE
+      BodyKey: ALL_LIVES_RESTORED_NOTIFICATION_BODY
+      Category: 10
+  - Identifier: 50
+    Config:
+      TitleKey: ONE_LIFE_RESTORED_NOTIFICATION_TITLE
+      BodyKey: ONE_LIFE_RESTORED_NOTIFICATION_BODY
+      Category: 10
+  - Identifier: 60
+    Config:
+      TitleKey: SNACK_FEAST_REMINDER_NOTIFICATION_TITLE
+      BodyKey: SNACK_FEAST_REMINDER_NOTIFICATION_BODY
+      Category: 20
+  - Identifier: 70
+    Config:
+      TitleKey: MASTERS_LEAGUE_END_NOTIFICATION_TITLE
+      BodyKey: MASTERS_LEAGUE_END_NOTIFICATION_BODY
+      Category: 30
+  - Identifier: 100
+    Config:
+      TitleKey: MINE_QUEST_FAIL_COOLDOWN_ENDED_NOTIFICATION_TITLE
+      BodyKey: MINE_QUEST_FAIL_COOLDOWN_ENDED_NOTIFICATION_BODY
+      Category: 40
+  - Identifier: 110
+    Config:
+      TitleKey: SUGAR_RUSH_FINISHED_NOTIFICATION_TITLE
+      BodyKey: SUGAR_RUSH_FINISHED_NOTIFICATION_BODY
+      Category: 50

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87819049de3cdfdb601075f194d1ac86, type: 3}
+  m_Name: CommonDialogAssets
+  m_EditorClassIdentifier:
+  MoreLivesDialog: {fileID: 114683915078197659, guid: e424f951e6539fe48a7636a18dc829df, type: 2}
+  NoNetworkDialog: {fileID: 114620731848211838, guid: dc9a0b66778be5342ba9f3d0865d828b, type: 2}
+  RoomArtOfflineDialog: {fileID: 114605381708229357, guid: b4cdf14b9eca021428b5fd73e95d91cc, type: 2}
+  PurchaseFailedDialog: {fileID: 114039493951169655, guid: a0c5c80022558d744a4a2d621a0d5eea, type: 2}
+  PurchaseCompletedDialog: {fileID: 114425168691915970, guid: 807324f1cab50e34fa378e69b237b02f, type: 2}
+  PurchaseRestoredDialog: {fileID: 114639567298982132, guid: 982538c448cff384fb42bf512f924faa, type: 2}
+  ShopLoadingPanel: {fileID: 114522897322766591, guid: 862c7e61411cf10479e227e83e24f09b, type: 2}
+  PurchaseProcessPanel: {fileID: 114392628236949356, guid: c1db0090e4f0e81468c8b2b9728a714f, type: 2}
+  ShopDialog: {fileID: 114474075096546820, guid: 957b410618e31e34c8dc4fa89152f297, type: 2}
+  ForceUpdateDialog: {fileID: 114234531356775889, guid: a89e7bcdbaec50246968da0aa13a97ef, type: 2}
+  UserDeletedDialog: {fileID: 114124826353515124, guid: a477395c3bb9648488f8d3596b1f9289, type: 2}
+  ForceRestartDialog: {fileID: 114188984555322642, guid: 7b86bd834176aa2468f18af8e2febbb6, type: 2}
+  EnterNameDialog: {fileID: 114097751015917697, guid: e85ebbef699b2094e9272abc37840a53, type: 2}
+  AnnouncementDialog: {fileID: 114980361489617337, guid: 48ceae8b99a37af499fef14efb24c970, type: 2}
+  AccountInUseDialog: {fileID: 114309399813109679, guid: 8cdbb90d3f0c0e443a98901cac1c0d13, type: 2}
+  Blackout: {fileID: 212692717051590802, guid: e6e87c0263c21cb4786d0a67bb475e64, type: 2}
+  TooltipView: {fileID: 114848599540722667, guid: d96d541c7475391419d07e77a9586db9, type: 2}

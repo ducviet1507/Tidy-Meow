@@ -1,0 +1,41 @@
+namespace TidyRoom.Core.Units
+{
+	public enum ManagerId
+	{
+		DatabaseService = 0,
+		AppManager = 1,
+		LevelSceneContext = 2,
+		HomeSceneContext = 3,
+		SceneChangeManager = 4,
+		CameraManager = 5,
+		DialogManager = 6,
+		FlowManager = 7,
+		InventoryManager = 8,
+		SaveManager = 9,
+		AdManager = 10,
+		AnalyticsManager = 11,
+		AudioManager = 12,
+		RemoteConfigManager = 13,
+		SolverManager = 14,
+		IAPManager = 15,
+		LoadingManager = 16,
+		DeeplinkManager = 17,
+		HapticManager = 18,
+		LevelDownloadManager = 19,
+		NetworkManager = 20,
+		LiveOpsContext = 21,
+		TimeManager = 22,
+		SpecialOfferContext = 23,
+		CommandManager = 24,
+		ProfileManager = 25,
+		DirectiveManager = 26,
+		ThemeManager = 27,
+		NotificationManager = 28,
+		ABManager = 29,
+		AdConsentManager = 30,
+		HelpshiftManager = 31,
+		SocialSignInManager = 32,
+		IdleFrameRateManager = 33,
+		RoomArtManager = 34
+	}
+}

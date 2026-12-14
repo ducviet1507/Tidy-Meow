@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f96330c50b05ad2274fb9e0498fc126, type: 3}
+  m_Name: LevelFeedbackAssets
+  m_EditorClassIdentifier:
+  Font: {fileID: 11400000, guid: 23e6418bc0f9b194daab0d27ccd6385f, type: 2}
+  WordMaterials:
+  - {fileID: 2100000, guid: 6fecc9f90002f7241b9406176f0e7387, type: 2}
+  - {fileID: 2100000, guid: 61fa6c15176e6f5448d2fe1ccec9e6da, type: 2}
+  - {fileID: 2100000, guid: 8db3dcabbc4ef2f468205d443bed6202, type: 2}
+  - {fileID: 2100000, guid: c5cb0280a1259ab46b2f4231b7304d20, type: 2}
+  - {fileID: 2100000, guid: dee3a18b0a3a747448c5e95a253c6ceb, type: 2}
+  - {fileID: 2100000, guid: 356c9b74f208ead47a07b04c6c09530d, type: 2}
+  OnFireMaterial: {fileID: 2100000, guid: 0281c7b91354c3f418fcac3ee2473e30, type: 2}
+  AdditiveMaterial: {fileID: 2100000, guid: 1393d95e4c2a1ed4e9b427a2819cf7ba, type: 2}
+  ThumbsUp: {fileID: 21300000, guid: 416339243ef8def4a91f7ded34fbeebd, type: 2}
+  Clap: {fileID: 21300000, guid: 5831271d7a0cf574c8d303aba7c933b3, type: 2}
+  ClapLines: {fileID: 21300000, guid: 61d88c6048c56644abb7ad3322f89f3c, type: 2}
+  Glow: {fileID: 21300000, guid: 651855b66576e4b46a248441ab90d7f0, type: 2}
+  Confetti: {fileID: 21300000, guid: 89e398470ecb3ec40a485575d874f617, type: 2}
+  Dot: {fileID: 21300000, guid: 8be2b1775a9538d42b960d6a7fe1fa0a, type: 2}
+  Star: {fileID: 21300000, guid: 546ef81cb401a29428710a42a0adc08a, type: 2}
+  RewardHit: {fileID: 114108830530106358, guid: 669516bf3e0c7914ab9bb3d457a75ffd, type: 2}
+  ProgressBadge: {fileID: 114744720224404474, guid: de845b38b6e252243b41b1985bde5b44, type: 2}
+  ConfettiColors:
+  - {r: 1, g: 0.82, b: 0.2, a: 1}
+  - {r: 0.36, g: 0.8, b: 0.36, a: 1}
+  - {r: 0.3, g: 0.65, b: 1, a: 1}
+  - {r: 1, g: 0.45, b: 0.6, a: 1}
+  - {r: 0.7, g: 0.5, b: 1, a: 1}
+  - {r: 1, g: 0.6, b: 0.25, a: 1}

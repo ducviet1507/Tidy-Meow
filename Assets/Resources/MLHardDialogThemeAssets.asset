@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eba232b672cc818b4e976e0b4f77b13, type: 3}
+  m_Name: MLHardDialogThemeAssets
+  m_EditorClassIdentifier:
+  BackgroundSprite: {fileID: 21300000, guid: 79fce9c1bac01f047a4f3de4141c30b8, type: 2}
+  BackgroundLightSprite: {fileID: 21300000, guid: 8abb1b774b90c3f4bb5c10c201c2bf67, type: 2}
+  BackgroundDarkSprite: {fileID: 21300000, guid: 66ab98c073c426f49b3a93eeefaf7527, type: 2}
+  RibbonSprite: {fileID: 21300000, guid: 3bf3bbdee1679204db034eccc17dbb2b, type: 2}
+  BigButtonFrameSprite: {fileID: 21300000, guid: 2f2d2e722f3ff3f459fdcfd6109ae6cb, type: 2}
+  SmallButtonFrameSprite: {fileID: 21300000, guid: 0d38edb901d716644a5bffac994a6fcc, type: 2}
+  SquareButtonFrameSprite: {fileID: 21300000, guid: 475d6be8da1cbbb4f84fb1b99fb61b72, type: 2}
+  CloseButtonFrameSprite: {fileID: 21300000, guid: 9b63901a92b019a468d5140049c3c4d3, type: 2}
+  FontMaterial: {fileID: 2100000, guid: 87d26e3aa3e2cb641a590bf29940af3f, type: 2}
+  FontColor: {r: 1, g: 1, b: 1, a: 1}
+  BlackoutColor: {r: 0, g: 0, b: 0, a: 0.65}

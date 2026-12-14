@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52c74fbd35169190f59ccab805e161b1, type: 3}
+  m_Name: BaseHomeThemeAssets
+  m_EditorClassIdentifier:
+  BackgroundColor: {r: 0.003921569, g: 0.1254902, b: 0.4, a: 1}
+  BackgroundPatternColor: {r: 0, g: 0.047058824, b: 0.16078432, a: 0.1882353}
+  HeaderBaseSprite: {fileID: 21300000, guid: e03eba67cb13381408d2c514e92c2d4a, type: 2}
+  HeaderTextMaterial: {fileID: 2100000, guid: 37403df2bfa252547937eb5d686fb315, type: 2}
+  PanelBackgroundSprite: {fileID: 21300000, guid: cd986b3c112da644d9b1beb4e6700e7e, type: 2}
+  PanelDividerSprite: {fileID: 0}
+  TabBackgroundColor: {r: 0.007843138, g: 0.09411765, b: 0.30980393, a: 1}
+  TabButtonActiveSprite: {fileID: 21300000, guid: e619d6022c25713449315146c0be64bb, type: 2}
+  TabButtonInactiveSprite: {fileID: 21300000, guid: 72be2daeb0bbcdf479f57353caa8460e, type: 2}
+  TabLineSprite: {fileID: 21300000, guid: 3f061a9e0e1943c43885c1e81804f89f, type: 2}
+  TabInactiveTextColor: {r: 0.27450982, g: 0.48235294, b: 0.89411765, a: 1}
+  BodyTextMaterial: {fileID: 2100000, guid: 4faba1e7dc24f8f4d9890e8cd1788773, type: 2}
+  BodyTextColor: {r: 1, g: 1, b: 1, a: 1}
+  SettingsNotificationButtonBackgroundSprite: {fileID: 0}
+  SettingsNotificationButtonSprite: {fileID: 0}
+  SettingsTextColor: {r: 0.15294118, g: 0.24313726, b: 0.45490196, a: 0.8901961}
+  NavBarBackgroundSprite: {fileID: 21300000, guid: c78f1ed98d03d534b98bed73fba955c1, type: 2}
+  NavButtonFrameSprite: {fileID: 21300000, guid: dbb0686ec3309e74d91d3eee8930d92b, type: 2}
+  NavButtonSelectedBaseSprite: {fileID: 21300000, guid: 8f47721ff784ec94d94c427f99a7d58e, type: 2}
+  navIcons:
+  - Page: 1
+    Icon: {fileID: 21300000, guid: 101c152a674a8424ebc432348d461d7e, type: 2}
+  - Page: 2
+    Icon: {fileID: 21300000, guid: c1eb02ee5fa603b47a544fa6aed08bc2, type: 2}
+  - Page: 3
+    Icon: {fileID: 21300000, guid: f96765c9ce5312b498fedd70d4bfee98, type: 2}
+  - Page: 4
+    Icon: {fileID: 21300000, guid: 44b413a8a5e9e254eb729eb922510050, type: 2}
+  - Page: 5
+    Icon: {fileID: 21300000, guid: 61bf06cae358b6340be3f46a3361d1be, type: 2}

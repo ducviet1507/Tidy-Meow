@@ -1,0 +1,57 @@
+// TidyRoom AdFloorEngine floor script (contract 1, see AdFloorScript.cs): the median band rule. The build carries this file
+// as its baked script, and it is the same rule as AdFloorRule.Compute (C#), floor for floor given the same ctx and
+// Math.random(); the editor check "Tidy Room/Ads/Floor Scripts: Check" compares the two.
+//
+// trial 0: anchor = the best ready ad's eCPM ("fresh") on slot 1 when the format had no exact impression this session
+// and the newest exact one is older than staleHours (or there is none); otherwise the median of the last anchorCount
+// exact eCPMs ("median"); with neither, the slot parks parkSec. Floor = anchor x uniform(band), raised to the best
+// ready ad x cascadeMargin ("+cascade"). A floor out of range parks too.
+// trial > 0 (the last load had no fill): park parkSec, then start again at trial 0 with a new floor.
+var AD_FLOOR_CONTRACT = 1;
+var AD_FLOOR_SCRIPT = "median_band";
+
+function median(values) {
+  var sorted = values.slice().sort(function (a, b) { return a - b; });
+  var middle = Math.floor(sorted.length / 2);
+  return sorted.length % 2 === 1 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
+}
+
+function floor(ctx, slot, trial) {
+  var engine = ctx.engine;
+  if (trial > 0) {
+    return { park: engine.parkSec, reason: "no fill" };
+  }
+
+  var history = ctx.history;
+  var best = ctx.bestReadyEcpm;
+  // staleHours in whole milliseconds, rounded half up (as the engine's C# test before scripts rounded it).
+  var staleMs = Math.floor(engine.staleHours * 3600000 + 0.5);
+  var isStale = history.length === 0 || ctx.nowMs - history[history.length - 1].ts > staleMs;
+  var anchor;
+  var note;
+  if (slot === 1 && ctx.sessionExactCount === 0 && isStale && best > 0) {
+    anchor = best;
+    note = "fresh";
+  } else if (history.length > 0) {
+    var last = history.slice(Math.max(0, history.length - engine.anchorCount)).map(function (entry) {
+      return entry.ecpm;
+    });
+    anchor = median(last);
+    note = "median";
+  } else {
+    return { park: engine.parkSec, reason: "no anchor: no exact impression and no ready ad to start from" };
+  }
+
+  var multiplier = ctx.band[0] + Math.random() * (ctx.band[1] - ctx.band[0]);
+  var value = anchor * multiplier;
+  if (best > 0 && value < best * engine.cascadeMargin) {
+    value = best * engine.cascadeMargin;
+    note += "+cascade";
+  }
+
+  if (!isFinite(value) || value <= 0 || value >= 10000) {
+    return { park: engine.parkSec, reason: "floor " + value + " out of range (anchor " + anchor + ")" };
+  }
+
+  return { floor: Math.max(0.01, value), anchor: anchor, note: note };
+}

@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!200 &20000000
+ShaderVariantCollection:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FTUEShadersToPrewarm
+  m_Shaders:
+  - first: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 66, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 106, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: _SUNDISK_SIMPLE
+        passType: 0
+  - first: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords: _ALPHABLEND_ON
+        passType: 0
+      - keywords: PROCEDURAL_INSTANCING_ON SHADOWS_DEPTH _ALPHABLEND_ON
+        passType: 8
+  - first: {fileID: 9000, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9001, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9002, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9003, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9004, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9007, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9101, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 9103, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10720, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 10757, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 19011, guid: 0000000000000000f000000000000000, type: 0}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 88b27ae901fc49f4e887fa680b3bce7c, type: 3}
+    second:
+      variants:
+      - keywords: _OUTPUT_DEPTH
+        passType: 0
+  - first: {fileID: 4800000, guid: d2e3ba44bd931bd459d613f89cd7ee89, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 1702065f4bcff2b4c8fde0e07f59ca2b, type: 3}
+    second:
+      variants:
+      - keywords: _USE_FAST_SRGB_LINEAR_CONVERSION
+        passType: 0
+  - first: {fileID: 4800000, guid: 7e52ba6f75203cf4f93bb1ac324d90d5, type: 3}
+    second:
+      variants:
+      - keywords: _ENABLE_ALPHA_OUTPUT _FXAA
+        passType: 0
+  - first: {fileID: 4800000, guid: 7b17ea517c75493448b4511e98d3cd55, type: 3}
+    second:
+      variants:
+      - keywords: _ENABLE_ALPHA_OUTPUT
+        passType: 0
+  - first: {fileID: 4800000, guid: 1ccc4e4f04b19c449b236c9767f56c40, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: d532a6d4d0997b84094f01831bbd4334, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: _BLUE_NOISE _ORTHOGRAPHIC _SAMPLE_COUNT_MEDIUM _SOURCE_DEPTH_NORMALS
+        passType: 0
+  - first: {fileID: 4800000, guid: 173b034c852bbb241bd443948f5a0fe7, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: e54823be9c3e76548818174586e615d3, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 07b8ab9c05dfd60418f97ec653225078, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: OUTLINE_ON
+        passType: 0
+      - keywords: OUTLINE_ON UNDERLAY_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: efcdb19896cbb1c4a94bf293e48721ef, type: 3}
+    second:
+      variants:
+      - keywords: SHADOWS_DEPTH _CFXR_GLOW_POW_P8 _FADING_ON
+        passType: 8
+      - keywords: _CFXR_GLOW_POW_P8 _FADING_ON
+        passType: 13
+  - first: {fileID: 4800000, guid: b5a3eb94d33d683488ea49187c5d6aaf, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 41e382f6ad6e2134093b389898c06649, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 3a5b3fab0d55dbb4082156adf5ab55da, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+      - keywords: UNDERLAY_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: c5d6eef2e2cf1f0499218df53cdce6ee, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 14
+  - first: {fileID: 4800000, guid: afd1d2f1fe7acf4418c23f30e5cf89c8, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 7adaf78ae40a7ba469df467e1455cd57, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: 18df7cad94470704b9d87f038ecb00c0, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: f53b303f7c15f6c4cb79292ecd5fd290, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: cff5dcead24e3b7408703bac9d2668d7, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 13
+  - first: {fileID: 4800000, guid: 98f0224a532be0f42a20faa0078ac801, type: 3}
+    second:
+      variants:
+      - keywords:
+        passType: 0
+  - first: {fileID: 4800000, guid: bc5d0f2fff83e4c47ad2456de1bef4d8, type: 3}
+    second:
+      variants:
+      - keywords: _ENABLEINNEROUTLINE_ON _ENABLESINEGLOW_ON _SHADERFADING_FULL _SHADERSPACE_UV _TEXTURELAYER1SHEETTOGGLE_ON _TEXTURELAYER2SHEETTOGGLE_ON
+        passType: 0
+  - first: {fileID: 4800000, guid: 76a7db6d72875144a8db6a17abd892af, type: 3}
+    second:
+      variants:
+      - keywords: _SHADERFADING_NONE _SHADERSPACE_UV _TEXTURELAYER1SHEETTOGGLE_ON _TEXTURELAYER2SHEETTOGGLE_ON
+        passType: 13

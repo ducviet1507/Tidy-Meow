@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5733197d27f59435991822911e2093c7, type: 3}
+  m_Name: ProfileAvatarCollection
+  m_EditorClassIdentifier:
+  avatars:
+  - Key: Witch
+    Sprite: {fileID: 21300000, guid: 45f3dd6be096b4e439ebb9fb29ceccd1, type: 2}
+  - Key: Dino
+    Sprite: {fileID: 21300000, guid: 4f2ecb5e4c6721440bb00a5d8ec0ac9d, type: 2}
+  - Key: Fish
+    Sprite: {fileID: 21300000, guid: 6fa94abc406bbd346add985e11eea2de, type: 2}
+  - Key: Bot
+    Sprite: {fileID: 21300000, guid: 6cd5421bcc267064ea6f14a57bd3c9de, type: 2}
+  - Key: Pineapple
+    Sprite: {fileID: 21300000, guid: 416efc3096175e2469b1a1bb33f1a8f5, type: 2}
+  - Key: Farmer
+    Sprite: {fileID: 21300000, guid: 32bb55299ed46e2478f1d7210a372c1b, type: 2}
+  - Key: Pigeon
+    Sprite: {fileID: 21300000, guid: 7d08d4684bb67b041b85a8f515209303, type: 2}
+  - Key: Astro
+    Sprite: {fileID: 21300000, guid: 1c44d24cc5c6c0a48a3f6a0c7c86401f, type: 2}
+  - Key: Pirate
+    Sprite: {fileID: 21300000, guid: 698c3c1965c79094888ba46c5ca5e3ce, type: 2}
+  - Key: Cowboy
+    Sprite: {fileID: 21300000, guid: 1a23c81696106774e963de3a0758c681, type: 2}
+  - Key: Banana
+    Sprite: {fileID: 21300000, guid: a29c83ecc1ca5cd42bbfbf7310774784, type: 2}
+  - Key: Cactus
+    Sprite: {fileID: 21300000, guid: 32968129c106eed4c8b4c9dd08e11e0f, type: 2}
+  - Key: Tropical
+    Sprite: {fileID: 21300000, guid: 95dc018dfca604e4da73de586d7d13a2, type: 2}
+  - Key: Robin
+    Sprite: {fileID: 21300000, guid: 9493d0ec5ee6b8b46ae53a9a31349819, type: 2}
+  - Key: Jones
+    Sprite: {fileID: 21300000, guid: 5714595b648a07c41910e3ace50f58f0, type: 2}
