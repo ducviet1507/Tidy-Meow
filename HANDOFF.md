@@ -30,7 +30,14 @@ _Cập nhật lần cuối: 2026-12-16_
 - **KHÔNG** copy core loop gốc: tap đồ vào khay match-3, timer, thua khi đầy khay.
 - Tránh puzzle logic/manh mối nặng não.
 
-## Design hiện tại (đề xuất, chờ user chốt chi tiết)
+## Design MỚI (2026-12-16, đang đề xuất — thay hướng Unbox & Place bên dưới)
+- User feedback: Unbox & Place chưa ổn (level cao nhiều đồ → bóng lẫn lộn). Yêu cầu: chỉ **move & tap**, có **cốt truyện về mèo**, giữ tinh thần puzzle "tìm & chọn" của game gốc nhưng không giống.
+- Đề xuất chính: **"Kitten Hide & Seek"** — mèo con trốn trong phòng bừa bộn; tap đồ nhỏ để dọn, kéo đồ to sang bên để lộ chỗ trốn, tap mèo con khi thấy. Mỗi thao tác tốn 1 **Paw**; hết Paw = thua. Manh mối: đuôi thò ra, đồ rung, "zzz", dấu chân. Đồ chồng lớp: chỉ dọn được đồ trên cùng.
+- Phương án phụ: "Cat Nap Path" (dọn đường cho mèo về ổ), "Cat Wishes" (mèo đòi đồ, tìm & kéo tới — gần game gốc hơn).
+- Cốt truyện: trạm cứu hộ mèo / cat café; mèo con đi lạc vào 200 ngôi nhà; mèo cứu được về café (meta sưu tập mèo).
+- Cần art mới: sprite mèo con nhiều tư thế (asset gốc không có sẵn).
+
+## Design cũ: Unbox & Place (bị user chê, giữ để tham khảo)
 - **Core: "Unbox & Place"** — phòng gần trống có **bóng xám** của đồ vật; tap mở thùng carton → đồ rơi ra → **kéo đồ vào đúng bóng** → snap, lên màu. Lấp hết bóng = thắng. Level 30–90s.
 - Độ khó tăng nhẹ: đồ na ná (decoy), thứ tự nhẹ (kệ trước, sách sau), đồ bày lộn xộn, đồ rác phải kéo vào **thùng rác**.
 - **Thua (không phải do timer): "Client Patience"** — 3 tim; kéo sai = -1 tim; hết tim = thua. Continue +2 tim (ad/coin).
