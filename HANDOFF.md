@@ -2,7 +2,7 @@
 
 Ghi chú để tiếp tục làm việc trên máy khác. **Cập nhật file này mỗi khi kết thúc phiên làm việc / trước khi push.**
 
-_Cập nhật lần cuối: 2026-12-14_
+_Cập nhật lần cuối: 2026-12-16_
 
 ## Repo & môi trường
 - Remote: https://github.com/ducviet1507/Tidy-Meow (branch `main`)
@@ -30,14 +30,29 @@ _Cập nhật lần cuối: 2026-12-14_
 - **KHÔNG** copy core loop gốc: tap đồ vào khay match-3, timer, thua khi đầy khay.
 - Tránh puzzle logic/manh mối nặng não.
 
+## Design hiện tại (đề xuất, chờ user chốt chi tiết)
+- **Core: "Unbox & Place"** — phòng gần trống có **bóng xám** của đồ vật; tap mở thùng carton → đồ rơi ra → **kéo đồ vào đúng bóng** → snap, lên màu. Lấp hết bóng = thắng. Level 30–90s.
+- Độ khó tăng nhẹ: đồ na ná (decoy), thứ tự nhẹ (kệ trước, sách sau), đồ bày lộn xộn, đồ rác phải kéo vào **thùng rác**.
+- **Thua (không phải do timer): "Client Patience"** — 3 tim; kéo sai = -1 tim; hết tim = thua. Continue +2 tim (ad/coin).
+- Modifier cho level khó (mỗi 3–4 level): đồ dễ vỡ → mèo phá → thảm chờ giới hạn ô (chỉ thỉnh thoảng, vì gần giống "đầy khay" của game gốc) → giới hạn lượt kéo.
+- Timer chỉ dùng cho level bonus/event.
+- Booster: Magnet (tự đặt 3 đồ), Flashlight (chỉ chỗ đặt), Freeze (chỉ level có timer).
+- Bonus mỗi 5 level: **"Put It Back"** — nhìn phòng 3s, chó chạy qua làm loạn, kéo đồ về chỗ cũ.
+- Meta: mỗi phòng = nhà một khách hàng (200 phòng); **album bộ sưu tập** ~400 bộ đồ; (phase 2) trang trí nhà riêng.
+- Pacing: L1–10 không thua; từ L11 có tim; level khó fail ~25–35%, thường <10%.
+- Đề xuất mặc định cho câu hỏi còn mở: ads-first (rewarded + interstitial từ L8), thua retry miễn phí (chưa có global lives), engine Unity.
+- Đã loại: puzzle logic theo luật/manh mối ("House Rules") vì nặng não; "Pack It" (xếp đồ vào thùng) để dự phòng.
+
 ## Trạng thái hiện tại
 - [x] Init git + `.gitignore` Unity, commit & push toàn bộ project lên `main`.
-- [ ] Chốt core mechanic cho game mới.
-- [ ] Prototype scene đầu tiên.
+- [x] Chọn hướng core mechanic: Unbox & Place + fail bằng Client Patience.
+- [ ] User chốt: monetization, modifier nào, global lives hay không, bản quyền asset.
+- [ ] Viết GDD 1 trang (20 level đầu, economy, vị trí ads).
+- [ ] Prototype scene đầu tiên (kéo vào bóng, 3 phòng).
 
 ## Rủi ro / lưu ý
 - **Bản quyền asset chưa xác nhận** — asset và DLL là của game gốc. Nên để repo **private**; phải xử lý trước khi phát hành.
 
 ## Việc tiếp theo
-- Brainstorm & chốt core mechanic (đơn giản, Android).
-- Dựng prototype tối thiểu dùng `roomitems` + `roombackgrounds`.
+- Chốt các câu hỏi còn mở ở trên, rồi viết GDD 1 trang.
+- Prototype: 1 scene, 3 phòng, drag-snap vào bóng, tim, decoy, thùng rác, popup thắng/thua.
