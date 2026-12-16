@@ -2,11 +2,16 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1045 &1
 EditorBuildSettings:
-  serializedVersion: 2
   m_ObjectHideFlags: 0
+  serializedVersion: 2
   m_Scenes:
+  - enabled: 1
+    path: Assets/_Game/Scenes/Loading.unity
+    guid: f52dad59a690c8947be9ecb1d5ba572e
+  - enabled: 1
+    path: Assets/_Game/Scenes/Gameplay.unity
+    guid: 5bbbe985a95722a46a44cc72d508b1ea
   - enabled: 1
     path: Assets/Scenes/StartScene.unity
     guid: e289bad302559e24aa1fe57f421b069d
   m_configObjects: {}
-  m_UseUCBPForAssetBundles: 0

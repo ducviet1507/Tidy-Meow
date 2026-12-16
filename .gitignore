@@ -41,3 +41,8 @@ crashlytics-build.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Screenshots captured while testing (Unity MCP)
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+/Captures/
